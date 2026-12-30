@@ -18,6 +18,10 @@
 <p>I’m a student of <b>Multiplatform Software Development</b> at <b>Fatec</b>, I'm actively seeking an internship to apply and grow my skills. I'm exploring opportunities in Front-End, Back-End, DevOps, and Full-Stack Development.</p>
    &nbsp;&nbsp;
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/gradient-divider.gif" alt="" width="100%">
+</p>
+
 ## Where to Find Me
 
 &nbsp;&nbsp;
@@ -252,6 +256,10 @@ Spanish         ▰▱▱▱▱▱ 17%
 <p align="center">
   <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=E0399A7D37633FC6190BF0FEE7D561262E988CAF1C8199EF6E7872AAF43F04DF" title="OCI Foundations" target="_blank"><picture><source srcset="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/oci-foundations.png"><img alt="OCI Foundations" width="150"/></picture></a><a href="https://www.credly.com/badges/b57f3075-ad46-49c6-b6d7-036299fbf854/public_url" title="Cyber Threat Management" target="_blank"><picture><source srcset="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/cyber-threat-management.png"><img alt="Cyber Threat Management" width="150"/></picture></a></p>
 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/gradient-divider.gif" alt="" width="100%">
+</p>
 
 ##
 

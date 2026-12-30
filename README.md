@@ -151,6 +151,10 @@
   </picture>
 </a>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/gradient-divider.gif" alt="" width="100%">
+</p>
+
 ## Software I Know
 
 <br>
@@ -221,6 +225,10 @@
 - PyCharm
 -->
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/gradient-divider.gif" alt="" width="100%">
+</p>
+
 
 ## Languages I Speak
 
@@ -231,6 +239,9 @@ Japanese        ▰▰▰▱▱▱ 50%
 Spanish         ▰▱▱▱▱▱ 17% 
 ```
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/gradient-divider.gif" alt="" width="100%">
+</p>
 
 ## Badges
 

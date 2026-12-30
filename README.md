@@ -62,6 +62,43 @@
 </a>
 &nbsp;
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/gradient-divider.gif" alt="" width="100%">
+</p>
+
+## My Projects
+
+<table align="center">
+  <tr>
+    <th>Project</th>
+    <th>What it does</th>
+    <th>Built with</th>
+    <th>Links</th>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/engelandressa/kai-personal-ai-assistant">🤖 KAI</a></b></td>
+    <td>Personal AI assistant that runs a local model, has its own personality and saves memories only with your permission.</td>
+    <td>Python · Ollama · SQLite · Pytest</td>
+    <td align="center">🚧 In progress<br><a href="https://github.com/engelandressa/kai-personal-ai-assistant">Code</a></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/engelandressa/recortar-videos">🎬 Video Trimmer</a></b></td>
+    <td>Cuts sections of a video into separate MP4 files, in the browser or as a Windows desktop app.</td>
+    <td>JavaScript · ffmpeg.wasm · Python</td>
+    <td align="center"><a href="https://video-trimmer-self.vercel.app/">Live demo ✨</a><br><a href="https://github.com/engelandressa/recortar-videos">Code</a></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/engelandressa/qrcode-generator-python">🔳 QR Code Generator</a></b></td>
+    <td>Creates QR codes for links, text, phone, e-mail and Wi-Fi.</td>
+    <td>Python · Flask · Tkinter</td>
+    <td align="center"><a href="https://qrcode-generator-python.vercel.app/">Live demo ✨</a><br><a href="https://github.com/engelandressa/qrcode-generator-python">Code</a></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/gradient-divider.gif" alt="" width="100%">
+</p>
+
 ## Technologies I'm Learning
 
 &nbsp;&nbsp;

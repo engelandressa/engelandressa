@@ -88,7 +88,7 @@
   <tr>
     <td><b><a href="https://github.com/engelandressa/recortar-videos">🎬 Video Trimmer</a></b></td>
     <td>Cuts sections of a video into separate MP4 files, in the browser or as a Windows desktop app.</td>
-    <td>JavaScript · ffmpeg.wasm · Python</td>
+    <td>`JavaScript` · `ffmpeg.wasm` · `Python`</td>
     <td align="center"><a href="https://video-trimmer-self.vercel.app/">Live demo ✨</a><br><a href="https://github.com/engelandressa/recortar-videos">Code</a></td>
   </tr>
   <tr>

@@ -75,27 +75,27 @@
 <table align="center">
   <tr>
     <th>Project</th>
-    <th>What it does</th>
-    <th>Built with</th>
+    <th>Description</th>
+    <th>Technologies</th>
     <th>Links</th>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/engelandressa/kai-personal-ai-assistant">🤖 KAI</a></b></td>
+    <td><b><a href="https://github.com/engelandressa/kai-personal-ai-assistant">🤖&nbsp;KAI</a></b></td>
     <td>Personal AI assistant that runs a local model, has its own personality and saves memories only with your permission.</td>
-    <td>Python · Ollama · SQLite · Pytest</td>
-    <td align="center">🚧 In progress<br><a href="https://github.com/engelandressa/kai-personal-ai-assistant">Code</a></td>
+    <td><code>Python</code> <code>Ollama</code> <code>Qwen3</code> <code>SQLite</code> <code>Pytest</code></td>
+    <td align="center">🚧&nbsp;<a href="https://github.com/engelandressa/kai-personal-ai-assistant">Code</a></td>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/engelandressa/recortar-videos">🎬 Video Trimmer</a></b></td>
+    <td><b><a href="https://github.com/engelandressa/recortar-videos">🎬&nbsp;Video&nbsp;Trimmer</a></b></td>
     <td>Cuts sections of a video into separate MP4 files, in the browser or as a Windows desktop app.</td>
-    <td>`JavaScript` · `ffmpeg.wasm` · `Python`</td>
-    <td align="center"><a href="https://video-trimmer-self.vercel.app/">Live demo ✨</a><br><a href="https://github.com/engelandressa/recortar-videos">Code</a></td>
+    <td><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>ffmpeg.wasm</code> <code>Python</code> <code>Tkinter</code> <code>PyInstaller</code></td>
+    <td align="center"><a href="https://video-trimmer-self.vercel.app/">Demo</a>&nbsp;·&nbsp;<a href="https://github.com/engelandressa/recortar-videos">Code</a></td>
   </tr>
   <tr>
-    <td><b><a href="https://github.com/engelandressa/qrcode-generator-python">🔳 QR Code Generator</a></b></td>
+    <td><b><a href="https://github.com/engelandressa/qrcode-generator-python">🔳&nbsp;QR&nbsp;Code&nbsp;Generator</a></b></td>
     <td>Creates QR codes for links, text, phone, e-mail and Wi-Fi.</td>
-    <td>Python · Flask · Tkinter</td>
-    <td align="center"><a href="https://qrcode-generator-python.vercel.app/">Live demo ✨</a><br><a href="https://github.com/engelandressa/qrcode-generator-python">Code</a></td>
+    <td><code>Python</code> <code>Flask</code> <code>HTML</code> <code>Tkinter</code> <code>qrcode</code> <code>Pillow</code></td>
+    <td align="center"><a href="https://qrcode-generator-python.vercel.app/">Demo</a>&nbsp;·&nbsp;<a href="https://github.com/engelandressa/qrcode-generator-python">Code</a></td>
   </tr>
 </table>
 

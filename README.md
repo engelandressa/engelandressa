@@ -163,32 +163,6 @@
 
 <br>
 
-<!--
-<table border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td align="left">
-      <a href="https://stackshare.io/engelandressa/my-production-stack" target="_blank">
-        <img 
-          src="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/click-here.gif"
-          alt="Visit my production stack"
-          height="50"
-        />
-      </a>
-    </td>
-    <td width="300"></td>
-    <td align="right">
-      <a href="https://andressaengel.com" target="_blank">
-        <img 
-          src="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/cloud-git.gif"
-          alt="Andressa Engel Portfolio"
-          height="80"
-        />
-      </a>
-    </td>
-  </tr>
-</table>
--->
-
 <p align="center">
   <a href="https://andressaengel.com" target="_blank">
     <img 
@@ -215,20 +189,6 @@
   </a>
 </p>
 
-
-
-
-<!-- 
-- Visual Studio Code
-- Figma
-- Photoshop
-- InDesign
-- Illustrator
-- Clip Studio Paint
-- CapCut
-- PyCharm
--->
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/gradient-divider.gif" alt="" width="100%">
 </p>
@@ -251,10 +211,10 @@ Spanish         ▰▱▱▱▱▱ 17%
 
 &nbsp;
 <p align="center">
-  <a href="https://www.credly.com/badges/c93941aa-8d28-4d0c-bc2c-8dbae12483b9" title="Python Essentials 1" target="_blank"><picture><source srcset="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/python-essentials-1.png"><img alt="Python Essentials 1" width="150"/></picture></a><a href="https://www.credly.com/badges/8134d964-3a17-40ad-acf1-b12f0e3f71a5" title="Python Essentials 2" target="_blank"><picture><source srcset="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/python-essentials-2.png"><img alt="Python Essentials 2" width="150"/></picture></a></p>
+  <a href="https://www.credly.com/badges/c93941aa-8d28-4d0c-bc2c-8dbae12483b9" title="Python Essentials 1" target="_blank"><picture><source srcset="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/python-essentials-1.png"><img alt="Python Essentials 1" width="50"/></picture></a><a href="https://www.credly.com/badges/8134d964-3a17-40ad-acf1-b12f0e3f71a5" title="Python Essentials 2" target="_blank"><picture><source srcset="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/python-essentials-2.png"><img alt="Python Essentials 2" width="50"/></picture></a></p>
 &nbsp;
 <p align="center">
-  <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=E0399A7D37633FC6190BF0FEE7D561262E988CAF1C8199EF6E7872AAF43F04DF" title="OCI Foundations" target="_blank"><picture><source srcset="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/oci-foundations.png"><img alt="OCI Foundations" width="150"/></picture></a><a href="https://www.credly.com/badges/b57f3075-ad46-49c6-b6d7-036299fbf854/public_url" title="Cyber Threat Management" target="_blank"><picture><source srcset="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/cyber-threat-management.png"><img alt="Cyber Threat Management" width="150"/></picture></a></p>
+  <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=E0399A7D37633FC6190BF0FEE7D561262E988CAF1C8199EF6E7872AAF43F04DF" title="OCI Foundations" target="_blank"><picture><source srcset="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/oci-foundations.png"><img alt="OCI Foundations" width="50"/></picture></a><a href="https://www.credly.com/badges/b57f3075-ad46-49c6-b6d7-036299fbf854/public_url" title="Cyber Threat Management" target="_blank"><picture><source srcset="https://raw.githubusercontent.com/engelandressa/engelandressa/main/img/cyber-threat-management.png"><img alt="Cyber Threat Management" width="50"/></picture></a></p>
 
 
 <p align="center">
@@ -268,127 +228,3 @@ Spanish         ▰▱▱▱▱▱ 17%
 Thank you for exploring my page!
 
 ```
-   <!--
-<p align="center" title="woof">
-  <a href="https://andressaengel.com/"><img src="https://github.com/engelandressa/engelandressa/blob/main/img/nina-pixel-icon.png" alt="woof" width="30"/></a>
-
-  <a href="https://www.amazon.com.br/hz/wishlist/ls/2EYF9GLP0DDZV?ref_=wl_share" title="Hey!" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/engelandressa/engelandressa/blob/main/img/nina-pixel-icon.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/engelandressa/engelandressa/blob/main/img/chocolate-cake-pixel-icon.png">
-    <img alt="Hey!" align="right" src="https://github.com/engelandressa/engelandressa/blob/main/img/chocolate-cake-pixel-icon.png" width="30">
-  </picture>
-</a>
-
-  <a href="https://andressaengel.com/" title="Hey!" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/engelandressa/engelandressa/blob/main/img/nina-pixel-icon.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/engelandressa/engelandressa/blob/main/img/pudding-pixel-icon.png">
-    <img alt="Hey!" align="left" src="https://github.com/engelandressa/engelandressa/blob/main/img/pudding-pixel-icon.png" width="30">
-  </picture>
-</a>
-
--->
-
-<!-- 
-<p align="left">
-<a href="https://andressaengel.com/"><img src="https://github.com/engelandressa/engelandressa/blob/main/nina-pixel-icon.png" alt="Nina" width="20"/></a><h1>Hi, I'm Andressa!</h1>
-</p>
-<img align="left" src="https://github.com/engelandressa/engelandressa/blob/main/coffee-pixel-icon.png" height="50" ><h1>Hi, I'm Andressa!</h1>
-
-
-
-# Hi, I'm Andressa!
-
-<table>
-  <tr>
-    <td>
-      <img src="https://github.com/engelandressa/engelandressa/blob/main/pixel-walking.gif" alt="Pixel Art Walking" width="150"/>
-    </td>
-    <td>
-     <p>I'm a <b>Brazilian Graphic Designer</b> with almost 4 years of experience. </p>
-      <p>Currently, I'm <b>transitioning into the tech field</b>, combining my background in visual design with new skills in UI/UX and software development. </p>
-      <p>I’ve recently started a degree in <b>Multiplatform Software Development</b> at <b>Fatec</b>, and I am actively looking for an internship to apply and grow my skills in a professional environment.</p>
-    </td>
-  </tr>
-</table>
--->
-
-
-
-<!--
-
-<p align="center">
-  <a href="https://andressaengel.com/">Andressa Engel</a> | Graphic Designer | Developer In Progress | 2025 .
-</p>
-
-
-<div>
-  [<img src="https://github.com/engelandressa/engelandressa/blob/main/coffee-pixel-icon.png" height="20em" align="left" alt="Follow Andressa Engel on LinkedIn" title="Follow Andressa Engel on LinkedIn"/>](https://www.linkedin.com/in/andressa-engel/)<h1>Oi Teste</h1>
-</div>
-
-<div class="container">
-  <img class="image" src="https://github.com/engelandressa/engelandressa/blob/main/coffee-pixel-icon.png" alt="Descrição da imagem" width="50" height="50">
-  <p>Este é o texto que ficará ao lado da imagem.</p>
-</div>
-
-<img align='left' src="https://github.com/engelandressa/engelandressa/blob/main/coffee-pixel-icon.png" height="25" >
-
-<p><h1>Hi, I'm Andressa!</h1></p>
-
- &nbsp;&nbsp;
-<p>I'm a <b>Brazilian Graphic Designer</b> with 4+ years of experience. </p>
-<p>Currently, I'm <b>transitioning into the tech field</b>, combining my background in visual design with new skills in UI/UX and software development. </p>
-<p>I’ve recently started a degree in <b>Multiplatform Software Development</b> at <b>Fatec</b>, and I am actively looking for an internship to apply and grow my skills in a professional environment.</p>
-   &nbsp;&nbsp;
-
-**engelandressa/engelandressa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
-
-
-
-- <b>LinkedIn:</b> [Andressa Engel](https://www.linkedin.com/in/andressa-engel/)
-- <b>Website:</b> [Portfolio Website](https://andressaengel.com/)
-
-
-## Where To Find Me
-
-   &nbsp;&nbsp;
- [<img src="https://github.com/engelandressa/engelandressa/blob/main/linkedin-icon.png" height="30em" align="center" alt="Follow Andressa Engel on LinkedIn" title="Follow Andressa Engel on LinkedIn"/>](https://www.linkedin.com/in/andressa-engel/)
-   &nbsp;&nbsp;
- [<img src="https://github.com/engelandressa/engelandressa/blob/main/web-icon.png" height="30em" align="center" alt="Check Out Andressa Engel's Website - Portfolio" title="Check Out Andressa Engel's Website - Portfolio"/>](https://andressaengel.com/)
- &nbsp;&nbsp;
- [<img src="https://github.com/engelandressa/engelandressa/blob/main/email-icon.png" height="30em" align="center" alt="Mail to Andressa Engel" title="Mail to Andressa Engel"/>](mailto:engelandressa@hotmail.com)
- &nbsp;&nbsp;
- [<img src="https://github.com/engelandressa/engelandressa/blob/a8827231f5ca72001a852665a4dfcaad02728851/behance-icon.png" height="30em" align="center" alt="Follow Andressa Engel on Behance" title="Follow Andressa Engel on Behance"/>](https://www.behance.net/engelandressa)
-
- ## Technologies I'm Learning
-
- &nbsp;&nbsp;
- [<img src="https://github.com/engelandressa/engelandressa/blob/main/html-icon.png" height="30em" align="center" alt="HTML 5" title="HTML 5"/>](https://www.linkedin.com/in/andressa-engel/)
- &nbsp;&nbsp;
- [<img src="https://github.com/engelandressa/engelandressa/blob/main/css-3-icon.png" height="30em" align="center" alt="CSS 3" title="CSS 3"/>](https://www.linkedin.com/in/andressa-engel/)
- &nbsp;&nbsp;
- [<img src="https://github.com/engelandressa/engelandressa/blob/main/java-script-icon.png" height="30em" align="center" alt="Javascript" title="Javascript"/>](https://www.linkedin.com/in/andressa-engel/)
- &nbsp;&nbsp;
- [<img src="https://github.com/engelandressa/engelandressa/blob/main/python-icon.png" height="30em" align="center" alt="Python" title="Python"/>](https://www.linkedin.com/in/andressa-engel/)
- &nbsp;&nbsp;
-
- 
-<p align="center">
-  <img src="https://github.com/engelandressa/engelandressa/blob/main/nina-pixel-icon.png" alt="Nina" width="30"/>
-</p>
-
-
--->

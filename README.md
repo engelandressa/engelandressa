@@ -85,6 +85,12 @@
     <td><code>Python</code> <code>Ollama</code> <code>Qwen3</code> <code>SQLite</code> <code>Pytest</code></td>
     <td align="center">🚧&nbsp;<a href="https://github.com/engelandressa/kai-personal-ai-assistant">Code</a></td>
   </tr>
+   <tr>
+    <td><b><a href="https://github.com/engelandressa/empty-scene">🏞️&nbsp;Empty&nbsp;Scene</a></b></td>
+    <td>Removes moving people from a tripod video to create a clean photo.</td>
+    <td><code>Python</code> <code>OpenCV</code> <code>NumPy</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code></td>
+    <td align="center"><a href="https://empty-scene-web.vercel.app/">Demo</a>&nbsp;·&nbsp;<a href="https://github.com/engelandressa/empty-scene">Code</a></td>
+  </tr>
   <tr>
     <td><b><a href="https://github.com/engelandressa/recortar-videos">🎬&nbsp;Video&nbsp;Trimmer</a></b></td>
     <td>Cuts sections of a video into separate MP4 files, in the browser or as a Windows desktop app.</td>
